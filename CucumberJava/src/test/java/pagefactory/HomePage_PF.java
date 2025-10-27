@@ -26,7 +26,7 @@ public class HomePage_PF {
 
     @FindBy(xpath = "//*[contains(text(),'Sorry, there are no more seats available.')]")
     WebElement failureMessage;
-    
+   
     @FindBy(id="promotional_code")
     WebElement promotionalcodeTextbox;
     
